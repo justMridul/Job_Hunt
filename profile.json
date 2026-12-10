@@ -1,0 +1,52 @@
+{
+  "name": "Mridul Tripathi",
+  "current_title": "Software Engineering Undergraduate (2027 B.Tech Grad)",
+  "years_experience": 0,
+  "core_skills": [
+    "Data Structures & Algorithms",
+    "Python",
+    "C++",
+    "Java",
+    "LangGraph",
+    "OpenAI API",
+    "Multi-Agent AI Systems",
+    "Generative AI / LLMs",
+    "FastAPI",
+    "Distributed Systems",
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "PostgreSQL",
+    "MongoDB",
+    "RESTful APIs",
+    "Object-Oriented Design",
+    "System Design",
+    "Docker",
+    "CI/CD",
+    "Git/GitHub"
+  ],
+  "domains": [
+    "multi-agent AI workflows",
+    "generative AI and LLM applications",
+    "distributed systems",
+    "backend engineering",
+    "full-stack web development"
+  ],
+  "notable_projects": [
+    "Autonomous Multi-Agent Content Pipeline: Orchestrated 4 decoupled microservice agents (Research, Writer, Fact-Checker, Polisher) using Python, FastAPI, LangGraph, OpenAI, and PostgreSQL, achieving 0.85+ claim verification similarity and sub-3s response times across 100% of runs.",
+    "Job Tracker Pro: Full-stack MERN platform featuring JWT authentication, 10+ REST APIs, and optimized schemas that reduced database query overhead by 40% and latency by 35%.",
+    "HoverHub: Modular React component library with 50+ Framer Motion assets and automated GitHub Actions CI/CD pipelines maintaining 99.9% build uptime."
+  ],
+  "education": "B.Tech in Electronics and Communication Engineering, Jamia Millia Islamia (Expected Graduation June 2027, CGPA: 8.12/10)",
+  "target_titles": [
+    "Software Engineering Intern",
+    "SDE Intern",
+    "Backend Developer Intern",
+    "Full-Stack Developer Intern",
+    "AI Engineer Intern",
+    "AI/ML Engineer Intern",
+    "Software Engineer (New Grad / 2027)",
+    "AI Engineer (Entry Level)"
+  ],
+  "seniority": "intern / entry-level / 2027 new grad"
+}
